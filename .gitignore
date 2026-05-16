@@ -5,3 +5,5 @@ industrial-defect-detection-yolov8/
 runs/detect/
 yolov8m.pt
 yolo26n.pt
+download_pic.py
+yolo_c.py
